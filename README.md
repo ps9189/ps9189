@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Parkesh
 
-<!--
-**ps9189/ps9189** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- Passionate about Artificial Intelligence and Data Science
+- Interested in Machine Learning, Cyber Security and IoT
+- Exploring Web Development and Software Development
+- Always learning new technologies
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Programming: Python, Java, C
+- Web Development: HTML, CSS, JavaScript
+- Database: MySQL
+- Machine Learning: Scikit-learn, Pandas, NumPy
+- Tools: Git, GitHub, VS Code, Google Colab
+- IoT: ESP32, Blynk
+
+## Projects
+
+- Machine Learning Project
+- NextGen Donor Connect
+- College Attendance Tracker
+- Quiz Application
+- Digital Twin for Precision Agriculture
+
+## Career Objective
+
+To develop innovative technology solutions using
+Artificial Intelligence, Machine Learning and Data Science.
+
+## Connect with Me
+
+GitHub: https://github.com/ps9189
+
+---
+Learning, Improving and Evolving 🚀
+

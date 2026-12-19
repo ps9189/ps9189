@@ -1,7 +1,7 @@
 # Hi 👋, I'm Parkesh
 
 ## About Me
-- Passionate about Artificial Intelligence and Data Science
+- Passionate about Artificial Intelligence and Machine Learning
 - Interested in Machine Learning, Cyber Security and IoT
 - Exploring Web Development and Software Development
 - Always learning new technologies
